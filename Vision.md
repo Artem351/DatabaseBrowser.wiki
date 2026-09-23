@@ -1,0 +1,1 @@
+To create an intuitive, high-performance Integrated Development Environment (IDE) that empowers developers and data analysts to seamlessly design, manage, and optimize relational databases. By prioritizing SQLite support while maintaining extensibility for popular RDBMSs, the tool aims to bridge the gap between complex database administration and user-friendly visual interaction.
