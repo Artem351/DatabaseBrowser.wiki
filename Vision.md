@@ -1,1 +1,1 @@
-https://github.com/Artem351/DatabaseBrowser/blob/main/DatabaseBrowser.pdf
+https://github.com/Artem351/DatabaseBrowser/blob/main/docs/DatabaseBrowser.pdf
